@@ -14,7 +14,7 @@
 - Arcaea 로고 이미지: https://arcaea.lowiro.com/assets/logo-light-bg@2x-DFYwzuFS.png
 
 ## 배포 주소
-https://github.com/Elaski6573 #TODO : 아직 배포가 되어있지 않음
+- https://elaski6573.github.io/portfolio/
 
 
 [AI 사용 서약]
