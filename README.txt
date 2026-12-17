@@ -3,7 +3,8 @@
 ## 기능
 - 상단 헤더: 햄버거 메뉴(504px 이하) 토글, 로고(#home) 및 메뉴 클릭 시 섹션 전환 (직접 구현한 Fade In/Out 애니메이션)
 - 홈 섹션: Typed.js를 활용한 키워드 순환 타이핑 애니메이션
-- 프로젝트 섹션: Markdown 파일(marked) 동적 파싱 및 하단 고정 내비게이션(좌우 화살표/탭) 전환
+- 프로젝트 : Markdown 파일(marked) 동적 파싱 및 하단 고정 내비게이션(좌우 화살표/탭) 전환
+            프로젝트에 작성된 파일은 기존 프로젝트에서 가져옴
 
 ## 라이브러리
 - Marked https://cdn.jsdelivr.net/npm/marked@12/lib/marked.umd.js
