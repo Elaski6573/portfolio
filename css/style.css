@@ -10,6 +10,8 @@ body {
     color: #1e293b;
     font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
     overflow-x: hidden;
+    word-break: keep-all;
+    overflow-wrap: break-word;
 }
 
 a {
@@ -66,6 +68,47 @@ header .left-header img {
 
 header .left-header a:hover img {
     transform: scale(1.05);
+}
+
+.menu-toggle {
+    display: none;
+    width: 38px;
+    height: 38px;
+    padding: 8px;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    background-color: #ffffff;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.menu-toggle:hover {
+    background-color: #eff6ff;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #1e293b;
+    border-radius: 2px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-toggle.open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
 }
 
 ul.textMenu > li {
@@ -143,6 +186,17 @@ main.screen > section > :last-child {
     font-size: 1.25rem;
     padding-bottom: 10px;
     border-bottom: 1px solid #bfdbfe;
+}
+
+.home-typed-wrap {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.home-typed,
+.typed-cursor {
+    color: #2563eb;
 }
 
 .home-desc {
@@ -455,6 +509,45 @@ footer {
     footer {
         padding: 16px 20px;
         min-height: 80px;
+    }
+}
+
+@media (max-width: 504px) {
+    header {
+        position: relative;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    header .right-header {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 20;
+        background-color: #f8fbff;
+        border-bottom: 1px solid #dbeafe;
+        padding: 8px 16px;
+        box-shadow: 0 8px 20px rgba(30, 41, 59, 0.1);
+    }
+
+    header .right-header.open {
+        display: block;
+    }
+
+    ul.textMenu {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    ul.textMenu > li {
+        display: block;
+        padding: 8px 6px;
     }
 }
 

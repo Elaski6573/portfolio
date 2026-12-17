@@ -12,7 +12,12 @@
         <div class="left-header">
             <a href="#home"><img src="resources/icon.png" alt="Atlas Logo"></a>
         </div>
-        <nav class="right-header">
+        <button type="button" class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primaryMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="right-header" id="primaryMenu">
             <ul class="textMenu">
                 <li><a class="textLink" href="#about"><span>About</span></a></li>
                 <li><a class="textLink" href="#projects"><span>Projects</span></a></li>
@@ -27,7 +32,7 @@
             <div class="home-hero sectionCard">
                 <div class="home-text">
                     <div class="cardTitle">
-                        <h3>Atlas</h3>
+                        <h3>Atlas <span class="home-typed-wrap">— <span id="homeTyped" class="home-typed"></span></span></h3>
                     </div>
                     <p class="home-desc">
                         지도를 모아 한 권으로 엮은 아틀라스처럼, 직접 발견하고 만들어가는 경량 웹 프로젝트와 AI 협업 방법론, 그리고 플레이 경험을 담은 포트폴리오입니다.
@@ -169,6 +174,7 @@
         <p>Copyright 2026 Elaski(JaeHo Lee) &lt;elaski6573@gmail.com&gt;</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/marked@12/lib/marked.umd.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script src="js/app.js"></script>
     <script src="js/projects.js"></script>
 </body>
